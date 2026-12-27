@@ -1,0 +1,6 @@
+name: lobotomizedMobs
+version: '1.0'
+
+main: obotomizedMobs.LobotomizedMobs
+api-version: '1.21.11'
+load: POSTWORLD
